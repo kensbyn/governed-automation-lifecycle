@@ -1,12 +1,12 @@
-# Contributing to Governed Automation Engineering
+# Contributing to Governed Automation Lifecycle
 
-Thank you for helping improve Governed Automation Engineering (GAE).
+Thank you for helping improve Governed Automation Lifecycle.
 
-GAE is an open working proposal. Contributions should make the methodology clearer, more useful, safer, and easier to apply across different kinds of automation.
+Governed Automation Lifecycle is an open working proposal. Contributions should make the methodology clearer, more useful, safer, and easier to apply across different kinds of automation.
 
 ## Start with a discussion
 
-For a new concept, significant change, or question about direction, please open a [GitHub Discussion](https://github.com/kensbyn/governed-automation-engineering/discussions) first when Discussions are enabled. This helps establish the problem and gather feedback before substantial work begins.
+For a new concept, significant change, or question about direction, please open a [GitHub Discussion](https://github.com/kensbyn/governed-automation-lifecycle/discussions) first when Discussions are enabled. This helps establish the problem and gather feedback before substantial work begins.
 
 Use an issue for a specific defect, unclear guidance, missing example, or actionable improvement. Use a pull request when you have a concrete change.
 
@@ -24,8 +24,8 @@ Use an issue for a specific defect, unclear guidance, missing example, or action
 2. **Keep claims supportable.** Distinguish established practice, informed opinion, and proposed guidance.
 3. **Make trade-offs visible.** Explain operational, security, reliability, cost, and usability implications where relevant.
 4. **Keep guidance broadly applicable.** Avoid organization-specific processes, proprietary terminology, confidential architecture, or internal operational details.
-5. **Respect the scope.** GAE concerns the engineering lifecycle of automation, from scripts and workflows to AI-assisted systems and autonomous agents. It is not intended to replace platform engineering, security, risk, or compliance disciplines.
-6. **Do not overstate maturity.** GAE is a working proposal, not an industry standard, certification, or compliance framework.
+5. **Respect the scope.** Governed Automation Lifecycle concerns the engineering lifecycle of automation, from scripts and workflows to AI-assisted systems and autonomous agents. It is not intended to replace platform engineering, security, risk, or compliance disciplines.
+6. **Do not overstate maturity.** Governed Automation Lifecycle is a working proposal, not an industry standard, certification, or compliance framework.
 
 ## Pull request process
 
