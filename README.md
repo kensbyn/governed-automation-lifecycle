@@ -1,18 +1,20 @@
-# Governed Automation Engineering (GAE)
+# Governed Automation Lifecycle
 
 An open, practical methodology for designing, building, governing, and operating automation responsibly, from scripts and workflows to AI-assisted systems and autonomous agents.
 
-GAE is a working proposal intended to support shared learning and thoughtful engineering. It is not an industry standard, certification, or compliance framework.
+Governed Automation Lifecycle is a working proposal intended to support shared learning and thoughtful engineering. It is not an industry standard, certification, or compliance framework.
 
 **Current published draft: v0.4.** The website hosts the canonical version of the methodology and its supporting resources.
 
-## Why GAE
+## Why this methodology
 
 Automation is often evaluated by what it executes and how efficiently it runs. Responsible automation engineering also needs to account for why it exists, the impact of failure, the authority it is allowed to exercise, and how it is assured and operated over time.
 
-GAE provides a practical way to reason about those concerns across the automation lifecycle.
+Governed Automation Lifecycle provides a practical way to reason about those concerns across the automation lifecycle.
 
 ## The five engineering areas
+
+These five areas are connected dimensions for engineering and governing automation. They are not intended to be treated as a rigid sequence of lifecycle stages.
 
 1. **Intent**: Define the outcome, ownership, boundaries, and success criteria.
 2. **Assessment**: Understand risk, impact, dependencies, and the consequences of failure.
@@ -42,13 +44,13 @@ These dimensions are not a simple one-to-one mapping. Higher-impact automation r
 
 ## Published documentation and community
 
-The website is the canonical home for the published GAE methodology and resources. This repository is the community space for questions, discussion, issues, and proposed contributions. The repository does not mirror the full website source.
+The website is the canonical home for the published methodology and its supporting resources. This repository is the community space for questions, discussion, issues, and proposed contributions. The repository does not mirror the full website source.
 
-- [GAE overview](https://ken.sbyn.net/frameworks/gae/)
-- [Whitepaper](https://ken.sbyn.net/frameworks/gae/whitepaper.html)
-- [Implementation documentation](https://ken.sbyn.net/frameworks/gae/documentation.html)
-- [Toolkit](https://ken.sbyn.net/frameworks/gae/toolkit.html)
-- [Maturity model](https://ken.sbyn.net/frameworks/gae/maturity-model.html)
+- [Methodology overview](https://ken.sbyn.net/frameworks/governed-automation-lifecycle/)
+- [Whitepaper](https://ken.sbyn.net/frameworks/governed-automation-lifecycle/whitepaper.html)
+- [Implementation documentation](https://ken.sbyn.net/frameworks/governed-automation-lifecycle/documentation.html)
+- [Toolkit](https://ken.sbyn.net/frameworks/governed-automation-lifecycle/toolkit.html)
+- [Maturity model](https://ken.sbyn.net/frameworks/governed-automation-lifecycle/maturity-model.html)
 
 ## Participate
 
@@ -62,10 +64,10 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a change. A pro
 
 ## Project status and boundaries
 
-GAE is an independent working proposal. It does not claim to be a universally accepted framework, and it should not be treated as a substitute for applicable laws, regulations, organizational policies, security standards, or professional judgment.
+Governed Automation Lifecycle is an independent working proposal. It does not claim to be a universally accepted framework, and it should not be treated as a substitute for applicable laws, regulations, organizational policies, security standards, or professional judgment.
 
 The goal is to make automation engineering more deliberate, explainable, and operationally responsible. Adapt the ideas to your context, share what works, and be clear about limitations and trade-offs.
 
 ## License
 
-The written GAE methodology and documentation published at [ken.sbyn.net/frameworks/gae/](https://ken.sbyn.net/frameworks/gae/) and in this repository are licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/). You may share and adapt the licensed material, including commercially, provided you follow the attribution requirements. See [LICENSE](LICENSE) for the license notice. Website code, design, branding, trademarks, and third-party material are excluded unless a separate notice says otherwise.
+The written methodology and documentation published at [ken.sbyn.net](https://ken.sbyn.net/frameworks/governed-automation-lifecycle/) and in this repository are licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/). You may share and adapt the licensed material, including commercially, provided you follow the attribution requirements. See [LICENSE](LICENSE) for the license notice. Website code, design, branding, trademarks, and third-party material are excluded unless a separate notice says otherwise.
