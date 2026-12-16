@@ -1,6 +1,6 @@
 ---
 name: Methodology proposal
-about: Propose a specific improvement to GAE
+about: Propose a specific improvement to Governed Automation Lifecycle
 title: "[Proposal]: "
 labels: ["proposal"]
 assignees: []
@@ -8,7 +8,7 @@ assignees: []
 
 ## Problem or gap
 
-What practical problem, ambiguity, or limitation should GAE address?
+What practical problem, ambiguity, or limitation should the methodology address?
 
 ## Proposed change
 
@@ -24,7 +24,7 @@ What could this improve? What new complexity, risk, or unintended consequence mi
 
 ## Affected areas
 
-Which GAE areas or resources are affected (Intent, Assessment, Architecture, Assurance, Operations, or supporting material)?
+Which engineering areas or resources are affected (Intent, Assessment, Architecture, Assurance, Operations, or supporting material)?
 
 ## Alternatives considered
 
