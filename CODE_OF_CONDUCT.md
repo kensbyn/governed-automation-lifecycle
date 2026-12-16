@@ -2,7 +2,7 @@
 
 ## Our commitment
 
-The Governed Automation Engineering community welcomes participation from people with different backgrounds, experience levels, and viewpoints. We are committed to providing a respectful, constructive environment for discussion and collaboration.
+The Governed Automation Lifecycle community welcomes participation from people with different backgrounds, experience levels, and viewpoints. We are committed to providing a respectful, constructive environment for discussion and collaboration.
 
 ## Expected behavior
 
