@@ -16,5 +16,5 @@ Explain the rationale, assumptions, and relevant trade-offs.
 - [ ] Claims are supportable and appropriately qualified.
 - [ ] No confidential, personal, or sensitive information is included.
 - [ ] Related documentation and examples have been updated.
-- [ ] The change stays within the scope of GAE.
+- [ ] The change stays within the scope of Governed Automation Lifecycle.
 - [ ] Any unresolved questions or limitations are called out.
